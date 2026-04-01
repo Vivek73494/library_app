@@ -1,24 +1,17 @@
-# README
+# 📚 Library App (Rails)
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A simple Library Management System built using Ruby on Rails and PostgreSQL.
 
-Things you may want to cover:
+## 🚀 Features
+- User authentication (login/logout)
+- Add, edit, delete books
+- View library catalog
 
-* Ruby version
+## 🛠️ Tech Stack
+- Ruby on Rails
+- PostgreSQL
+- Bootstrap
 
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+## ▶️ Run Locally
+```bash
+rails server
